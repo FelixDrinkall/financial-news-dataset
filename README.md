@@ -1,3 +1,5 @@
+
+
 # financial-news-dataset
 
 The following dataset contains 51,272 articles scraped from finance.yahoo.com. The articles were published between 2017 and 2023. Github repo for code is [here](https://github.com/FelixDrinkall/when_dimensionality_hurts).
@@ -5,7 +7,7 @@ The following dataset contains 51,272 articles scraped from finance.yahoo.com. T
 
 ## Load the data
 
-The data is in a compressed .xz format. To umcompress the data run the following command:
+The data is in a compressed .xz format. To decompress the data run the following command:
 
 ```bash
 xz -d data/*.xz
